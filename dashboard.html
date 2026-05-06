@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Librería El Caldero Mágico</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css">
+</head>
+<body>
+    <div class="app-shell">
+        <!-- Botón Hamburguesa -->
+        <button class="hamburger" id="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Sidebar Deslizante -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">El Caldero Mágico</span>
+                    <span class="brand-subtitle">Gestión Editorial</span>
+                </div>
+            </div>
+
+           
+
+            <nav class="sidebar-nav">
+                <a class="nav-link" href="#"><i class="fi fi-sr-star" style="color: white; font-size: 20px; margin-right: 8px; background-color: #00b19d; border-radius: 50%; padding: 2px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; vertical-align: middle;"></i>Favoritos</a>
+                <a class="nav-link active" href="#">Ventas</a>
+                <a class="nav-link" href="#">Compras</a>
+                <a class="nav-link" href="#">Stock</a>
+                <a class="nav-link" href="#">Caja y Bancos</a>
+                <a class="nav-link" href="#">Promociones</a>
+                <a class="nav-link" href="#">Reportes</a>
+                <a class="nav-link" href="#">E-commerce</a>
+                <a class="nav-link" href="#">Configuración</a>
+            </nav>
+
+            <!-- Perfil en mobile -->
+            <div class="mobile-profile-card">
+                <div class="profile-avatar">L</div>
+                <div class="profile-info">
+                    <span id="nombreUsuarioMobile">Usuario</span>
+                    <small>Siempre activo</small>
+                </div>
+            </div>
+
+            <button class="support-btn">Soporte IA</button>
+        </aside>
+
+        <!-- Overlay para cerrar menú -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+        <main class="dashboard-main">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <div>
+                        <strong class="topbar-title">Librería El Caldero Mágico</strong>
+                        <p class="topbar-subtitle">Buscar libros, facturas, clientes...</p>
+                    </div>
+                    <div class="search-box">
+                        <input type="search" placeholder="Buscar libros, facturas, clientes..." />
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <button class="icon-button">🔔</button>
+                    <button class="icon-button">💬</button>
+                    <div class="profile-card">
+                        <div class="profile-avatar">L</div>
+                        <div class="profile-info">
+                            <span id="nombreUsuario">Usuario</span>
+                            <small>Siempre activo</small>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="metrics-grid">
+                <article class="metric-card">
+                    <span class="metric-label">Ventas Totales
+                    <strong>$45.230,00</strong>
+                    <span class="metric-change positive">+12.5%</span>
+                </article>
+                <article class="metric-card">
+                    <span class="metric-label">Costos Totales</span>
+                    <strong>$18.450,00</strong>
+                    <span class="metric-change">-0.8%</span>
+                </article>
+                <article class="metric-card">
+                    <span class="metric-label">Beneficio Neto</span>
+                    <strong>$26.780,00</strong>
+                    <span class="metric-change positive">+8.2%</span>
+                </article>
+                <article class="metric-card">
+                    <span class="metric-label">Clientes Activos</span>
+                    <strong>1.284</strong>
+                    <span class="metric-change negative">-2.1%</span>
+                </article>
+            </section>
+
+            <section class="dashboard-grid">
+                <article class="chart-card">
+                    <div class="card-header">
+                        <div>
+                            <p class="card-subtitle">Comparativo de ingresos, costos y utilidad</p>
+                            <h2>Ventas Totales por Período</h2>
+                        </div>
+                        <a href="#" class="link-small">Ver todo</a>
+                    </div>
+                    <div class="chart-placeholder">
+                        <div class="chart-bar" style="height: 120px"></div>
+                        <div class="chart-bar orange" style="height: 160px"></div>
+                        <div class="chart-bar yellow" style="height: 90px"></div>
+                        <div class="chart-bar" style="height: 180px"></div>
+                        <div class="chart-bar orange" style="height: 130px"></div>
+                        <div class="chart-bar" style="height: 150px"></div>
+                    </div>
+                    <div class="chart-labels">
+                        <span>Ene</span><span>Feb</span><span>Mar</span><span>Abr</span><span>May</span><span>Jun</span>
+                    </div>
+                </article>
+
+                <article class="donut-card">
+                    <div class="card-header">
+                        <div>
+                            <p class="card-subtitle">Unidades disponibles por categoría</p>
+                            <h2>Categorías en Stock</h2>
+                        </div>
+                        <span class="badge">5.4k unidades</span>
+                    </div>
+                    <div class="donut-chart"></div>
+                    <div class="donut-legend">
+                        <div><span class="legend-dot green"></span>Literatura <strong>45%</strong></div>
+                        <div><span class="legend-dot orange"></span>Académico <strong>30%</strong></div>
+                        <div><span class="legend-dot pink"></span>Infantil <strong>25%</strong></div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="bottom-grid">
+                <article class="list-card">
+                    <div class="card-header">
+                        <h2>Top 5 Más Vendidos</h2>
+                        <a href="#">Ver todo</a>
+                    </div>
+                    <div class="list-item">
+                        <div class="book-thumb"></div>
+                        <div>
+                            <strong>El Alquimista Moderno</strong>
+                            <span>Paulo Coelho</span>
+                        </div>
+                        <span class="item-label">124 vtas</span>
+                    </div>
+                    <div class="list-item">
+                        <div class="book-thumb blue"></div>
+                        <div>
+                            <strong>Mecánica Cuántica</strong>
+                            <span>Stephen Hawking</span>
+                        </div>
+                        <span class="item-label">98 vtas</span>
+                    </div>
+                </article>
+
+                <article class="stats-card">
+                    <div class="card-header">
+                        <h2>Vendedores Estrella</h2>
+                    </div>
+                    <div class="progress-item">
+                        <span>Beatriz Salas</span>
+                        <strong>$12.400</strong>
+                        <div class="progress-bar"><span style="width: 92%"></span></div>
+                    </div>
+                    <div class="progress-item">
+                        <span>Jorge Aranda</span>
+                        <strong>$9.850</strong>
+                        <div class="progress-bar"><span style="width: 75%"></span></div>
+                    </div>
+                    <div class="progress-item">
+                        <span>María Luisa Pérez</span>
+                        <strong>$8.200</strong>
+                        <div class="progress-bar"><span style="width: 63%"></span></div>
+                    </div>
+                    <div class="progress-item">
+                        <span>Ricardo Montiel</span>
+                        <strong>$7.400</strong>
+                        <div class="progress-bar"><span style="width: 52%"></span></div>
+                    </div>
+                </article>
+
+                <article class="stock-card">
+                    <div class="card-header">
+                        <h2>Stock Crítico</h2>
+                    </div>
+                    <div class="stock-row">
+                        <div>
+                            <strong>Harry Potter I</strong>
+                            <span>Salamandra</span>
+                        </div>
+                        <span class="stock-count">2</span>
+                    </div>
+                    <div class="stock-row">
+                        <div>
+                            <strong>Crimen y Castigo</strong>
+                            <span>Austral</span>
+                        </div>
+                        <span class="stock-count">1</span>
+                    </div>
+                    <div class="stock-row">
+                        <div>
+                            <strong>La Ciudad y los Perros</strong>
+                            <span>Alfaguara</span>
+                        </div>
+                        <span class="stock-count">5</span>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
