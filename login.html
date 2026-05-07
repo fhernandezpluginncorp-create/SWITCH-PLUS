@@ -9,79 +9,58 @@
 </head>
 <body>
     <div class="login-container">
-        <!-- Mascota Robot -->
-        <div class="robot-mascot">
-            <div class="robot-body">
-                <div class="robot-head">
-                    <div class="robot-star"></div>
-                    <div class="robot-eyes">
-                        <div class="robot-eye left">
-                            <div class="pupil"></div>
-                        </div>
-                        <div class="robot-eye right">
-                            <div class="pupil"></div>
-                        </div>
-                    </div>
-                    <div class="robot-mouth"></div>
-                </div>
-                <div class="robot-chest">
-                    <div class="chest-icon">
-                        <svg viewBox="0 0 24 24" width="40" height="40">
-                            <polygon points="12,2 15,10 23,10 17,15 20,23 12,18 4,23 7,15 1,10 9,10" fill="#FF4757" stroke="#1e40af" stroke-width="1"/>
-                        </svg>
-                    </div>
-                </div>
-                <div class="robot-arm left-arm"></div>
-                <div class="robot-arm right-arm"></div>
-                <div class="robot-legs">
-                    <div class="robot-leg left-leg"></div>
-                    <div class="robot-leg right-leg"></div>
-                </div>
-            </div>
-            <div class="robot-message">¡Hola! Bienvenido</div>
-        </div>
-
         <div class="login-card">
-            <!-- Header con icono -->
-            <div class="login-header">
-                <div class="icon">📚</div>
-                <h1>Librería El Caldero Mágico</h1>
-                <p class="subtitle">Acceso al sistema</p>
-            </div>
+            <div class="login-content">
+                <div class="login-form-block">
+                    <!-- Header con icono -->
+                    <div class="login-header">
+                        <div class="icon">📚</div>
+                        <h1>Librería El Caldero Mágico</h1>
+                        <p class="subtitle">Acceso al sistema</p>
+                    </div>
 
-            <!-- Mensaje de error -->
-            <div id="errorMessage" class="error-message" style="display: none;">
-                ⚠ Por favor completa todos los campos
-            </div>
+                    <!-- Mensaje de error -->
+                    <div id="errorMessage" class="error-message" style="display: none;">
+                        ⚠ Por favor completa todos los campos
+                    </div>
 
-            <!-- Formulario de login -->
-            <form id="loginForm" class="login-form">
-                <div class="form-group">
-                    <label for="usuario" class="form-label">USUARIO</label>
-                    <input 
-                        type="text" 
-                        id="usuario" 
-                        name="usuario" 
-                        placeholder="Ingresa tu usuario"
-                        class="form-input"
-                    >
+                    <!-- Formulario de login -->
+                    <form id="loginForm" class="login-form">
+                        <div class="form-group">
+                            <label for="usuario" class="form-label">USUARIO</label>
+                            <input 
+                                type="text" 
+                                id="usuario" 
+                                name="usuario" 
+                                placeholder="Ingresa tu usuario"
+                                class="form-input"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contrasena" class="form-label">CONTRASEÑA</label>
+                            <input 
+                                type="password" 
+                                id="contrasena" 
+                                name="contrasena" 
+                                placeholder="Ingresa tu contraseña"
+                                class="form-input"
+                            >
+                        </div>
+
+                        <a href="#" class="forgot-password">¿Olvidé mi contraseña?</a>
+
+                        <button type="submit" class="btn-login">🔓 Iniciar sesión</button>
+                    </form>
                 </div>
 
-                <div class="form-group">
-                    <label for="contrasena" class="form-label">CONTRASEÑA</label>
-                    <input 
-                        type="password" 
-                        id="contrasena" 
-                        name="contrasena" 
-                        placeholder="Ingresa tu contraseña"
-                        class="form-input"
-                    >
+                <div class="login-gif">
+                    <video class="login-gif-image" autoplay muted loop playsinline>
+                        <source src="Imagen/gif robor.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
                 </div>
-
-                <a href="#" class="forgot-password">¿Olvidé mi contraseña?</a>
-
-                <button type="submit" class="btn-login">🔓 Iniciar sesión</button>
-            </form>
+            </div>
 
             <!-- Footer -->
             <div class="login-footer">

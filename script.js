@@ -1,6 +1,7 @@
 // Credenciales predefinidas (en producción usarías una base de datos)
 const usuarios = {
-    'Laura': 'Laura'
+    'Laura': 'Laura','Franklin': 'Franklin'
+
 };
 
 // Manejo del menú hamburguesa
@@ -37,6 +38,26 @@ document.addEventListener('DOMContentLoaded', function() {
     if (loginForm) {
         loginForm.addEventListener('submit', manejarLogin);
     }
+
+    const togglePasswordBtn = document.querySelector('.toggle-password');
+    if (togglePasswordBtn) {
+        togglePasswordBtn.addEventListener('click', function () {
+            const passwordInput = document.getElementById('contrasena');
+            if (!passwordInput) return;
+
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                this.textContent = '🙈';
+                this.setAttribute('aria-label', 'Ocultar contraseña');
+            } else {
+                passwordInput.type = 'password';
+                this.textContent = '👁️';
+                this.setAttribute('aria-label', 'Mostrar contraseña');
+            }
+        });
+    }
+
+    aplicarConfiguracionLogin();
 });
 
 function manejarLogin(e) {
@@ -82,6 +103,33 @@ function verificarSesion() {
         if (nombreMobile) {
             nombreMobile.textContent = usuarioLogueado;
         }
+    }
+}
+
+async function aplicarConfiguracionLogin() {
+    const configPath = 'login-config.json';
+    try {
+        const response = await fetch(configPath, { cache: 'no-store' });
+        if (!response.ok) {
+            throw new Error('No se pudo cargar la configuración');
+        }
+        const config = await response.json();
+        const gifPosition = config.gifPosition === 'left' ? 'left' : 'right';
+        const loginContent = document.querySelector('.login-content');
+        const loginGif = document.querySelector('.login-gif');
+        const loginFormBlock = document.querySelector('.login-form-block');
+
+        if (!loginContent || !loginGif || !loginFormBlock) {
+            return;
+        }
+
+        if (gifPosition === 'left') {
+            loginContent.insertBefore(loginGif, loginFormBlock);
+        } else {
+            loginContent.appendChild(loginGif);
+        }
+    } catch (error) {
+        console.warn('No se pudo cargar la configuración de login:', error);
     }
 }
 
