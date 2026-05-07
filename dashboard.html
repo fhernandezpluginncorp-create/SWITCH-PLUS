@@ -74,16 +74,11 @@
                 <div class="topbar-right">
                     <button class="icon-button">🔔</button>
                     <button class="icon-button">💬</button>
-                    <div class="profile-menu-wrapper">
-                        <div class="profile-card">
-                            <div class="profile-avatar">L</div>
-                            <div class="profile-info">
-                                <span id="nombreUsuario">Usuario</span>
-                                <small>Siempre activo</small>
-                            </div>
-                        </div>
-                        <div class="profile-dropdown">
-                            <button class="logout-btn" onclick="cerrarSesion()">🚪 Cerrar Sesión</button>
+                    <div class="profile-card">
+                        <div class="profile-avatar">L</div>
+                        <div class="profile-info">
+                            <span id="nombreUsuario">Usuario</span>
+                            <small>Siempre activo</small>
                         </div>
                     </div>
                 </div>
@@ -113,6 +108,7 @@
             </section>
 
             <section class="dashboard-grid">
+
                 <article class="chart-card">
                     <div class="card-header">
                         <div>
@@ -121,126 +117,67 @@
                         </div>
                         <a href="#" class="link-small">Ver todo</a>
                     </div>
-                    <div class="chart-legend-modern">
-                        <div class="legend-item">
-                            <span class="legend-color ventas"></span>
-                            <span>Ventas Totales</span>
+                    <div class="chart-placeholder modern-chart">
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$24.8k</span>
+                            <div class="chart-bar green" style="height: 180px"></div>
+                            <span class="bar-label">Ene</span>
                         </div>
-                        <div class="legend-item">
-                            <span class="legend-color costos"></span>
-                            <span>Costo Total</span>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$29.5k</span>
+                            <div class="chart-bar pink" style="height: 220px"></div>
+                            <span class="bar-label">Feb</span>
                         </div>
-                        <div class="legend-item">
-                            <span class="legend-color utilidad"></span>
-                            <span>Utilidad</span>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$21.4k</span>
+                            <div class="chart-bar yellow" style="height: 150px"></div>
+                            <span class="bar-label">Mar</span>
                         </div>
-                    </div>
-                    <div class="chart-placeholder grouped">
-                        <!-- Enero -->
-                        <div class="month-group">
-                            <div class="month-group-wrapper">
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar ventas" style="height: 160px"></div>
-                                    <span class="bar-value">$8.5K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar costos" style="height: 100px"></div>
-                                    <span class="bar-value">$5.2K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar utilidad" style="height: 60px"></div>
-                                    <span class="bar-value">$3.3K</span>
-                                </div>
-                            </div>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$31.2k</span>
+                            <div class="chart-bar green" style="height: 260px"></div>
+                            <span class="bar-label">Abr</span>
                         </div>
-                        <!-- Febrero -->
-                        <div class="month-group">
-                            <div class="month-group-wrapper">
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar ventas" style="height: 200px"></div>
-                                    <span class="bar-value">$11.2K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar costos" style="height: 120px"></div>
-                                    <span class="bar-value">$6.5K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar utilidad" style="height: 80px"></div>
-                                    <span class="bar-value">$4.7K</span>
-                                </div>
-                            </div>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$27.0k</span>
+                            <div class="chart-bar pink" style="height: 210px"></div>
+                            <span class="bar-label">May</span>
                         </div>
-                        <!-- Marzo -->
-                        <div class="month-group">
-                            <div class="month-group-wrapper">
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar ventas" style="height: 140px"></div>
-                                    <span class="bar-value">$6.3K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar costos" style="height: 85px"></div>
-                                    <span class="bar-value">$3.8K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar utilidad" style="height: 55px"></div>
-                                    <span class="bar-value">$2.5K</span>
-                                </div>
-                            </div>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$33.6k</span>
+                            <div class="chart-bar yellow" style="height: 240px"></div>
+                            <span class="bar-label">Jun</span>
                         </div>
-                        <!-- Abril -->
-                        <div class="month-group">
-                            <div class="month-group-wrapper">
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar ventas" style="height: 220px"></div>
-                                    <span class="bar-value">$12.6K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar costos" style="height: 140px"></div>
-                                    <span class="bar-value">$7.2K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar utilidad" style="height: 80px"></div>
-                                    <span class="bar-value">$5.4K</span>
-                                </div>
-                            </div>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$28.3k</span>
+                            <div class="chart-bar green" style="height: 200px"></div>
+                            <span class="bar-label">Jul</span>
                         </div>
-                        <!-- Mayo -->
-                        <div class="month-group">
-                            <div class="month-group-wrapper">
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar ventas" style="height: 180px"></div>
-                                    <span class="bar-value">$9.1K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar costos" style="height: 110px"></div>
-                                    <span class="bar-value">$5.6K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar utilidad" style="height: 70px"></div>
-                                    <span class="bar-value">$3.5K</span>
-                                </div>
-                            </div>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$26.7k</span>
+                            <div class="chart-bar pink" style="height: 190px"></div>
+                            <span class="bar-label">Ago</span>
                         </div>
-                        <!-- Junio -->
-                        <div class="month-group">
-                            <div class="month-group-wrapper">
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar ventas" style="height: 190px"></div>
-                                    <span class="bar-value">$10.5K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar costos" style="height: 115px"></div>
-                                    <span class="bar-value">$6.1K</span>
-                                </div>
-                                <div class="chart-bar-wrapper">
-                                    <div class="chart-bar utilidad" style="height: 75px"></div>
-                                    <span class="bar-value">$4.4K</span>
-                                </div>
-                            </div>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$32.1k</span>
+                            <div class="chart-bar yellow" style="height: 230px"></div>
+                            <span class="bar-label">Sep</span>
                         </div>
-                    </div>
-                    <div class="chart-labels grouped">
-                        <span>Ene</span><span>Feb</span><span>Mar</span><span>Abr</span><span>May</span><span>Jun</span>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$30.4k</span>
+                            <div class="chart-bar green" style="height: 220px"></div>
+                            <span class="bar-label">Oct</span>
+                        </div>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$34.8k</span>
+                            <div class="chart-bar pink" style="height: 250px"></div>
+                            <span class="bar-label">Nov</span>
+                        </div>
+                        <div class="chart-bar-wrapper">
+                            <span class="bar-value">$36.2k</span>
+                            <div class="chart-bar yellow" style="height: 270px"></div>
+                            <span class="bar-label">Dic</span>
+                        </div>
                     </div>
                 </article>
 
